@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>StreamFlow X</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
+
+</head>
+
+<body>
+
+<header>
+    <h1>📺 StreamFlow X</h1>
+    <div class="tag">by NovaTech Media</div>
+</header>
+
+<div class="topbar">
+    <input id="url" placeholder="Pega tu lista M3U (link GitHub RAW recomendado)">
+    <button onclick="loadM3U()">Cargar</button>
+</div>
+
+<div class="main">
+
+```
+<div class="sidebar">
+    <h3>⭐ Favoritos</h3>
+    <div id="favorites"></div>
+</div>
+
+<div class="content">
+    <div id="grid" class="grid"></div>
+
+    <div class="player">
+        <video id="video" controls></video>
+    </div>
+</div>
+```
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>

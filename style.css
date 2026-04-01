@@ -1,0 +1,81 @@
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background: #0f172a;
+color: white;
+}
+
+header {
+display: flex;
+justify-content: space-between;
+padding: 15px;
+background: #020617;
+}
+
+.tag {
+color: #38bdf8;
+}
+
+.topbar {
+padding: 10px;
+text-align: center;
+}
+
+input {
+width: 60%;
+padding: 10px;
+border-radius: 8px;
+border: none;
+}
+
+button {
+padding: 10px;
+background: #38bdf8;
+border: none;
+border-radius: 8px;
+cursor: pointer;
+}
+
+.main {
+display: flex;
+}
+
+.sidebar {
+width: 250px;
+background: #020617;
+padding: 10px;
+height: 90vh;
+overflow-y: auto;
+}
+
+.content {
+flex: 1;
+padding: 10px;
+}
+
+.grid {
+display: grid;
+grid-template-columns: repeat(auto-fill, 150px);
+gap: 10px;
+}
+
+.card {
+background: #1e293b;
+padding: 10px;
+border-radius: 10px;
+cursor: pointer;
+transition: 0.2s;
+}
+
+.card:hover {
+transform: scale(1.05);
+}
+
+.player {
+margin-top: 10px;
+}
+
+video {
+width: 100%;
+border-radius: 10px;
+}
